@@ -56,8 +56,8 @@ então o `dsh plugin add` o ativa como uma camada.
 dsh plugin --profile web add ./dsh-locale-ptbr
 
 # 2. Tarball (sem registrar nada)
-pnpm pack                                   # gera negriniainda-dsh-locale-ptbr-0.1.1.tgz
-dsh plugin --profile web add ./negriniainda-dsh-locale-ptbr-0.1.1.tgz
+pnpm pack                                   # gera negriniainda-dsh-locale-ptbr-0.1.2.tgz
+dsh plugin --profile web add ./negriniainda-dsh-locale-ptbr-0.1.2.tgz
 
 # 3. npm (recomendado para distribuição pública)
 npm publish                                 # roda `prepare` → reconstrói lib/client.js
