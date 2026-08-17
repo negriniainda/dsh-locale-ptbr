@@ -1,6 +1,6 @@
 {
   "name": "@negriniainda/dsh-locale-ptbr",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Brazilian Portuguese (pt-BR) locale plugin for DeepSeek Harness — translates the Web UI and auto-activates for Portuguese browsers.",
   "type": "module",
   "main": "lib/index.js",
