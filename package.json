@@ -1,0 +1,57 @@
+{
+  "name": "@negriniainda/dsh-locale-ptbr",
+  "version": "0.1.0",
+  "description": "Brazilian Portuguese (pt-BR) locale plugin for DeepSeek Harness — translates the Web UI and auto-activates for Portuguese browsers.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "locale",
+    "i18n",
+    "pt-BR",
+    "portuguese",
+    "translation"
+  ],
+  "license": "MIT",
+  "author": "negriniainda",
+  "homepage": "https://github.com/negriniainda/dsh-locale-ptbr#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/negriniainda/dsh-locale-ptbr.git"
+  },
+  "bugs": {
+    "url": "https://github.com/negriniainda/dsh-locale-ptbr/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepare": "node scripts/build.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ],
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
